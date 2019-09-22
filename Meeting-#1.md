@@ -4,14 +4,14 @@
 The first meeting of the Kimsquit project held on the 7th floor of Hall building on September 10th, 2019 from 5:30pm to 7pm.
 
 ## Attendees
-Colin Barber
-Jonathan Hsu
-Yun Shi Lin
-Cindy Lo
-Tashfia Naharin Proma
-David Ronci
-Leo Jr Silao
-Daphné Augier
+1. Colin Barber
+1. Jonathan Hsu
+1. Yun Shi Lin
+1. Cindy Lo
+1. Tashfia Naharin Proma
+1. David Ronci
+1. Leo Jr Silao
+1. Daphné Augier
 (team not complete yet)
 
 ## Report 
