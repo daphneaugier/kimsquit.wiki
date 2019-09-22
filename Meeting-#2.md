@@ -4,16 +4,16 @@
 The second meeting of Kimsquit was held on the 7th floor of the Hall Building on September 17th from 5:30pm to 7:30pm.
 
 ## Attendees
-Colin Barber
-Jonathan Hsu
-Yun Shi Lin
-Cindy Lo
-Tashfia Naharin Proma
-David Ronci
-Leo Jr Silao
-Daphné Augier
-Seif Elderbi
-Dmytro Semenov
+1. Colin Barber
+1. Jonathan Hsu
+1. Yun Shi Lin
+1. Cindy Lo
+1. Tashfia Naharin Proma
+1. David Ronci
+1. Leo Jr Silao
+1. Daphné Augier
+1. Seif Elderbi
+1. Dmytro Semenov
 (team complete except for Kennan who joined the team after the meeting)
 
 ## Report 
