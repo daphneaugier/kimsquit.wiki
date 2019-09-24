@@ -1,7 +1,7 @@
 # Meeting Minutes - Meeting #3
 
 ## Call to order 
-The third meeting was a video call on Google Hangouts on September 22th from 10am to -am.
+The third meeting was a video call on Google Hangouts on September 22th from 10am to 11:30am.
 
 ## Attendees
 1. Colin Barber
