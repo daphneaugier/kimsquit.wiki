@@ -12,7 +12,7 @@ The first meeting of the Kimsquit project held on the 7th floor of Hall building
 1. David Ronci
 1. Leo Jr Silao
 1. Daphné Augier
-(team not complete yet)
+* (team not complete yet)
 
 ## Report 
 * Discussed projects by professor from the different websites given
