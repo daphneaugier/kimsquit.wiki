@@ -18,4 +18,5 @@ The fifth meeting was a video call on Google Hangouts on October 6th from 10am t
 ## Report 
 
 * Went over iteration 1 as we got the feedback
-* Went over iteration 2 to add more details
+* Went over iteration 2 to add more details and review it
+* Need to add appendix 
