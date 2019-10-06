@@ -1,7 +1,7 @@
 # Meeting Minutes - Meeting #3
 
 ## Call to order 
-The fifth meeting was a video call on Google Hangouts on October 6th from 10am to 11:30am.
+The fifth meeting was a video call on Google Hangouts on October 6th from 10am to 11:50am.
 
 ## Attendees
 1. Colin Barber
