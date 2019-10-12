@@ -1,4 +1,4 @@
-# Meeting Minutes - Meeting #3
+# Meeting Minutes - Meeting #5
 
 ## Call to order 
 The fifth meeting was a video call on Google Hangouts on October 6th from 10am to 11:50am.
