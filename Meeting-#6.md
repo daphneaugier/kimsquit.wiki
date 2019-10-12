@@ -11,6 +11,7 @@ The sixth meeting was held on the seventh floor of the H building from 5:30pm to
 1. Kennan Hoa
 1. Leo Jr Silao
 1. Cindy Lo
+1. Seif Elderbi
 
 ## Report 
 
